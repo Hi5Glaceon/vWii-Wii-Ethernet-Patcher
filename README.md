@@ -25,6 +25,25 @@ New in v2.1-beta:
 The stock IOS only know the original AX88772. Newer chips use other product IDs and other registers.
 This tool changes the ETH module of the 20 IOS that contain one; everything else stays as it is.
 
+## Known issues in v2.1-beta
+
+A fixed version is in progress. Until then:
+
+- **Keep a separate copy of your backups.** A failed re-dump can delete an existing backup in
+  `sd:/wad/`. Copy the folder to your PC before using the patcher again.
+- **If an AX88179 / AX88179A is shown as "AX88772D", stop.** Press HOME and replug the adapter.
+  Do not confirm the patch.
+- **AX88179A at Gigabit:** connections can drop after a few minutes, and entering WiiConnect24
+  standby from the Homebrew Channel can freeze the console (only pulling the power cord helps).
+  Limit the port to 100M (see "Link speed: use 100M"). If your router can't, use an Ethernet
+  cable with only 2 wire pairs (4 wires) or a 10/100 switch in between. Or return to the
+  Wii Menu before switching the console off.
+- **Network homebrew from the Homebrew Channel:** with a patched IOS58, the HBC starts apps on
+  the unpatched IOS61, so they get no network through the adapter. Start them from
+  USB Loader GX (cIOS249) instead, or use apps that load IOS58 themselves.
+- With the AX88179A on a vWii, error code 50320 can show up in a game once. It was gone after
+  a restart. The cause is not known.
+
 ## Requirements
 
 - Wii or Wii U (vWii) with the Homebrew Channel
