@@ -43,6 +43,7 @@ A fixed version is in progress. Until then:
   USB Loader GX (cIOS249) instead, or use apps that load IOS58 themselves.
 - With the AX88179A on a vWii, error code 50320 can show up in a game once. It was gone after
   a restart. The cause is not known.
+- **Red screen right after the start (Wii):** The patcher crashes if a GameCube controller is plugged in. Unplug everything from the GameCube controller ports before you start it. Fixed in v2.2.
 
 ## Requirements
 
