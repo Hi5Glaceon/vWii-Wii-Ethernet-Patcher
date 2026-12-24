@@ -44,6 +44,7 @@ A fixed version is in progress. Until then:
 - With the AX88179A on a vWii, error code 50320 can show up in a game once. It was gone after
   a restart. The cause is not known.
 - **Red screen right after the start (Wii):** The patcher crashes if a GameCube controller is plugged in. Unplug everything from the GameCube controller ports before you start it. Fixed in v2.2.
+- Homebrew Channel is upside down after patching: This is harmless. The HBC flips its menu when it detects a modified IOS. Apps are not affected. Not able to fix.
 
 ## Requirements
 
